@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon/fonts/remixicon.css" rel="stylesheet">
+     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <title>Mac-er</title>
+
+</head>
+<body>
+    <!-------------------------------------------NAV BAR--------------------------------------------------------------->
+    <nav id="navbar" class="navbar">
+  <div class="nav-container">
+    <!-- Logo -->
+    <button id="logo-btn" class="nav-logo">
+      <span class="nav-logo-gold">Macer</span> Business
+    </button>
+
+    <!-- Desktop Navigation -->
+    <div class="nav-links-desktop">
+      <button class="nav-link" data-target="nosotros">Nosotros</button>
+      <button class="nav-link" data-target="servicios">Servicios</button>
+      <button class="nav-link" data-target="marcas-aliadas">Marcas Aliadas</button>
+      <button class="nav-link" data-target="beneficios">Beneficios</button>
+      <button id="btn-instagram-desktop" class="nav-btn">Síguenos</button>
+    </div>
+
+    <!-- Mobile Menu Button -->
+    <button id="mobile-menu-btn" class="mobile-menu-btn">☰</button>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div id="mobile-menu" class="mobile-menu">
+    <button class="mobile-link" data-target="nosotros">Nosotros</button>
+    <button class="mobile-link" data-target="servicios">Servicios</button>
+    <button class="mobile-link" data-target="marcas-aliadas">Marcas Aliadas</button>
+    <button class="mobile-link" data-target="beneficios">Beneficios</button>
+    <button id="btn-instagram-mobile" class="mobile-instagram-btn">Síguenos</button>
+  </div>
+</nav>
+
+<!------------------------- HERO ---------------------------------------------------------------------->
+
+    <section id="hero" class="hero-section">
+  <!-- Background image + gradients -->
+  <div class="hero-bg">
+    <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?ixlib=rb-4.0.3&auto=format&fit=crop&w=2000&q=80" alt="Oficina moderna de consultoría empresarial" />
+    <div class="hero-gradient-r"></div>
+    <div class="hero-gradient-t"></div>
+    <div class="hero-grid-overlay"></div>
+  </div>
+
+  <div class="hero-content">
+    <div class="hero-inner text-center">
+      <h1>
+        Impulsamos tu negocio 
+        <span class="hero-gradient-text">hacia el éxito</span>
+      </h1>
+      <p class="hero-subtitle">
+        Consultoría estratégica y crecimiento empresarial que transforma tu visión 
+        en resultados tangibles y sostenibles
+      </p>
+
+      <div class="hero-buttons">
+        <button id="btn-hero-contact" class="btn-gold">Agenda tu consulta</button>
+        <button id="btn-hero-services" class="btn-outline">Conoce nuestros servicios</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scroll indicator -->
+  <div class="scroll-indicator">
+    <div class="scroll-bar">
+      <div class="scroll-dot"></div>
+    </div>
+  </div>
+</section>
+
+<!------------------------------------ ABOUT ---------------------------------------------------->
+<section id="nosotros" class="about-section">
+  <div class="container">
+    <div class="about-grid">
+      <!-- Texto -->
+      <div class="about-text">
+        <h2 class="about-title">
+          ¿Quiénes <span class="highlight">somos</span>?
+        </h2>
+        <div class="about-paragraphs">
+          <p>
+            En <strong>Macer Business Consulting</strong>, somos especialistas en transformar desafíos empresariales en oportunidades de crecimiento sostenible.
+          </p>
+          <p>
+            Nuestro enfoque estratégico combina años de experiencia con metodologías innovadoras, brindando soluciones personalizadas que se adaptan a las necesidades específicas de cada cliente.
+          </p>
+          <p>
+            Creemos en el acompañamiento continuo como clave del éxito, estableciendo relaciones de confianza que perduran y generan valor a largo plazo para tu organización.
+          </p>
+        </div>
+      </div>
+
+      <!-- Imagen y Features -->
+      <div class="about-media">
+        <!-- Imagen de equipo -->
+        <div class="team-image-wrapper">
+          <img src="https://images.unsplash.com/photo-1559136555-9303baea8ebd?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+               alt="Equipo de Macer Business Consulting"
+               class="team-image">
+          <div class="image-overlay"></div>
+          <div class="image-caption">Nuestro equipo de expertos</div>
+        </div>
+
+        <!-- Features -->
+        <div class="about-features">
+          <div class="feature">
+            <span class="dot"></span>
+            <span>Consultoría estratégica especializada</span>
+          </div>
+          <div class="feature">
+            <span class="dot"></span>
+            <span>Soluciones financieras avanzadas</span>
+          </div>
+          <div class="feature">
+            <span class="dot"></span>
+            <span>Acompañamiento personalizado</span>
+          </div>
+          <div class="feature">
+            <span class="dot"></span>
+            <span>Resultados medibles y sostenibles</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-------------------------------------- SERVICE --------------------------------------------->
+
+ <section id="servicios" class="services-section">
+        <div class="container">
+            <!-- Encabezado -->
+            <div class="services-header">
+                <div class="badge">SERVICIOS ESPECIALIZADOS</div>
+                <h2>Excelencia en <span class="gold-text">Consultoría</span></h2>
+                <p>
+                    Transformamos empresas a través de soluciones estratégicas personalizadas que generan
+                    <span class="accent-text">resultados excepcionales</span>
+                </p>
+            </div>
+
+            <!-- Tarjetas de Servicios -->
+            <div class="services-grid" id="services-grid"></div>
+
+            <!-- Sección de Estadísticas -->
+            <div class="stats-section">
+                <h3>Resultados que <span class="gold-text">Hablan por Sí Solos</span></h3>
+                <p>Más de una década transformando empresas con soluciones estratégicas de clase mundial</p>
+                <div class="stats-grid" id="stats-grid"></div>
+            </div>
+        </div>
+    </section>
+
+<!-------------------------------------- Partners -------------------------------------------->
+ <section id="marcas-aliadas" class="partners-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Ecosistema <span class="gold-text">Macer</span></h2>
+                <p>Un conjunto de marcas aliadas que trabajan en sinergia para ofrecer soluciones integrales</p>
+            </div>
+            
+            <div class="partners-grid" id="partners-grid">
+                <!-- Partners se agregan dinámicamente con JS -->
+            </div>
+        </div>
+    </section>
+
+<!----------------------------------- Beneficios --------------------------------------------->
+  <section id="beneficios" class="benefits-section">
+        <div class="container">
+            <!-- Título -->
+            <div class="benefits-header">
+                <h2>¿Por qué elegir <span class="highlight">Macer</span>?</h2>
+                <p>Nos distinguimos por nuestro compromiso con la excelencia y los resultados</p>
+            </div>
+            
+            <!-- Beneficios -->
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="icon-wrapper">
+                        <div class="icon-bg">
+                            <svg class="icon-person" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/>
+                            </svg>
+                        </div>
+                        <div class="icon-highlight">100% personalizado</div>
+                    </div>
+                    <h3>Atención Personalizada</h3>
+                    <p>Cada proyecto recibe un enfoque único y personalizado, adaptado específicamente a las necesidades y objetivos de tu empresa.</p>
+                </div>
+                
+                <div class="benefit-card">
+                    <div class="icon-wrapper">
+                        <div class="icon-bg">
+                            <svg class="icon-check" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+                            </svg>
+                        </div>
+                        <div class="icon-highlight">Resultados garantizados</div>
+                    </div>
+                    <h3>Soluciones Efectivas</h3>
+                    <p>Metodologías probadas y estrategias basadas en datos que garantizan resultados medibles y sostenibles en el tiempo.</p>
+                </div>
+                
+                <div class="benefit-card">
+                    <div class="icon-wrapper">
+                        <div class="icon-bg">
+                            <svg class="icon-headphones" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 3a9 9 0 0 0-9 9v7c0 1.1.9 2 2 2h2v-8H5v-1a7 7 0 1 1 14 0v1h-2v8h2c1.1 0 2-.9 2-2v-7a9 9 0 0 0-9-9z"/>
+                            </svg>
+                        </div>
+                        <div class="icon-highlight">Soporte 24/7</div>
+                    </div>
+                    <h3>Acompañamiento Continuo</h3>
+                    <p>Soporte constante durante todo el proceso de implementación y seguimiento posterior para asegurar el éxito a largo plazo.</p>
+                </div>
+            </div>
+            
+            <!-- Stats -->
+            <div class="benefits-stats">
+                <div class="stat">
+                    <div class="stat-number">500+</div>
+                    <div class="stat-label">Proyectos exitosos</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-number">98%</div>
+                    <div class="stat-label">Satisfacción del cliente</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-number">15+</div>
+                    <div class="stat-label">Años de experiencia</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+<!----------------------------------------------FOOTER ---------------------------------------------->
+
+
+    <footer id="footer" class="footer">
+        <div class="container">
+            <!-- Main content -->
+            <div class="footer-grid">
+                <!-- Logo & Info -->
+                <div class="footer-logo">
+                    <h3>Macer Business Consulting</h3>
+                    <p>
+                        Especialistas en transformar desafíos empresariales en oportunidades de crecimiento sostenible. Tu éxito es nuestro compromiso.
+                    </p>
+                    <button id="btn-footer-instagram" class="btn-instagram">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                        </svg>
+                        Síguenos en Instagram
+                    </button>
+                </div>
+
+                <!-- Navigation -->
+                <div class="footer-nav">
+                    <h4>Navegación</h4>
+                    <ul>
+                        <li><button class="scroll-btn" data-target="hero">Inicio</button></li>
+                        <li><button class="scroll-btn" data-target="nosotros">Nosotros</button></li>
+                        <li><button class="scroll-btn" data-target="servicios">Servicios</button></li>
+                        <li><button class="scroll-btn" data-target="beneficios">Beneficios</button></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="footer-contact">
+                    <h4>Contacto</h4>
+                    <p><strong>Email:</strong><br />contacto@macer.com</p>
+                    <p><strong>Teléfono:</strong><br />+52 (871) 123-4567</p>
+                    <p><strong>Ubicación:</strong><br />Torreón, Coahuila, México</p>
+                </div>
+            </div>
+
+            <!-- Partners -->
+            <div class="footer-partners">
+                <h4>Nuestras Marcas Aliadas</h4>
+                <div class="partners-grid">
+                    <div class="partner">Fundación Tres Ángeles</div>
+                    <div class="partner">Let's Go Laguna</div>
+                    <div class="partner">360 Agencia</div>
+                    <div class="partner">APB Soluciones</div>
+                    <div class="partner">Capital Group</div>
+                    <div class="partner">Ernesto Cajero</div>
+                </div>
+            </div>
+
+            <!-- Legal -->
+            <div class="footer-legal">
+                <div class="legal-left">
+                    © <span id="current-year"></span> Macer Business Consulting. Todos los derechos reservados.
+                </div>
+                <div class="legal-right">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" style="display: inline-block; margin-right: 0.5rem;">
+                        <path d="M18 8h-1V6c0-2.76-2.24-5-5-5S7 3.24 7 6v2H6c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V10c0-1.1-.9-2-2-2zM9 6c0-1.66 1.34-3 3-3s3 1.34 3 3v2H9V6zm9 16H6V10h12v12z"/>
+                        <circle cx="12" cy="16" r="2"/>
+                    </svg>
+                    Aviso de Privacidad
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+<!---------------------------------------- whidgets --------------------------------------->
+    <!-- Promotional Banner -->
+    <div id="promo-banner" class="promo-banner hide">
+        <button id="dismiss-btn" class="dismiss-btn">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M18 6L6 18M6 6l12 12"/>
+            </svg>
+        </button>
+        <div class="banner-content">
+            <h3>¿Listo para llevar tu empresa <span class="accent-text">al siguiente nivel</span>?</h3>
+            <p>Da el primer paso hacia el éxito empresarial. Agenda una consulta personalizada y descubre cómo podemos impulsar tu crecimiento.</p>
+            <button class="action-btn" id="social-btn">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                </svg>
+                Síguenos en Instagram
+            </button>
+        </div>
+    </div>
+
+    <!-- Sidebar Widget -->
+    <div id="sidebar-widget" class="sidebar-widget hide">
+        <button class="widget-btn tel" data-tooltip="Llamar: +52 55 1234 5678">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/>
+            </svg>
+        </button>
+        <button class="widget-btn mail" data-tooltip="Email: contacto@macer.com">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
+            </svg>
+        </button>
+        <button class="widget-btn chat" data-tooltip="WhatsApp: +52 55 1234 5678">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.893 3.488"/>
+            </svg>
+        </button>
+    </div>
+            </svg>
+        </button>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
